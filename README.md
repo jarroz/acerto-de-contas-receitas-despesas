@@ -1,7 +1,3 @@
-# acerto-de-contas-receitas-despesas
-Programa em Python (terminal) que controla serviços prestados, vales e despesas de um prestador de serviço, com situação das despesas e saldo previsto. Projeto de Algoritmos.
-# Acerto de Contas: receitas, despesas e vales
-
 Projeto "Código que Resolve" da disciplina de Algoritmos (Profa. Andrea Marques).
 
 **Grupo:** [número do grupo]
