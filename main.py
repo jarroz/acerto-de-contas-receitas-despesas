@@ -92,6 +92,7 @@ while True:
     elif registro == 7:
         print(">>> SISTEMA FINALIZADO <<<")
         break
+        
     else:
         print("Opção inválida.")
 
